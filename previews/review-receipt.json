@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.03660000115633011,
+      0.04944999888539314,
+      0.028020000085234642
+    ],
+    "bounds_min": [
+      -0.03660000115633011,
+      0.0,
+      -0.047370001673698425
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.16387583315372467,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.02472499944269657,
+      -0.009675000794231892
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 64,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.16387583315372467,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 7560,
+    "vertex_count": 3836,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 135680,
+    "path": "\\\\?\\C:\\github\\eco-intent\\cyclochila-australasiae\\dist\\cyclochila-australasiae.10d",
+    "sha256": "df640d9ddd6be3c381f2eb3730c48065fc40d13e49d730a0f9cc6adb68fd503f"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 210876,
+      "camera_distance_applied": 0.16387583315372467,
+      "camera_distance_requested": 0.16387583315372467,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.02472499944269657,
+        -0.009675000794231892
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "e2d5824698fa4b39d4320d9c721c892626ff05cfbdaeecc4cd6076edd8de364a",
+      "width": 2048
+    },
+    {
+      "bytes": 178998,
+      "camera_distance_applied": 0.16387583315372467,
+      "camera_distance_requested": 0.16387583315372467,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.02472499944269657,
+        -0.009675000794231892
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "dc3eca5cba3ccf2f3ea572683cff5a9d0d2ddcba33d9e7f0aedf3c581a8f5089",
+      "width": 2048
+    },
+    {
+      "bytes": 178634,
+      "camera_distance_applied": 0.16387583315372467,
+      "camera_distance_requested": 0.16387583315372467,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.02472499944269657,
+        -0.009675000794231892
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "db119a6677e4ff372a6044c86b34403c818787df3825de8851ef6e1cb0d7b627",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-16",
+  "slug": "cyclochila-australasiae",
+  "inspected_by_generator": false
+}
