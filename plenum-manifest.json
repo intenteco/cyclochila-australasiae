@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/cyclochila-australasiae",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/cyclochila-australasiae",
   "slug": "cyclochila-australasiae",
   "title": "Green Grocer Cicada",
   "source_repo": "eco-intent",

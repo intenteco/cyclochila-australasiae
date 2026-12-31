@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 135680,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cyclochila-australasiae\\dist\\cyclochila-australasiae.10d",
+    "path": "\\/?/<workspace>/eco-intent/cyclochila-australasiae/dist/cyclochila-australasiae.10d",
     "sha256": "df640d9ddd6be3c381f2eb3730c48065fc40d13e49d730a0f9cc6adb68fd503f"
   },
   "textures": {
