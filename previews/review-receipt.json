@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 135680,
-    "path": "\\/?/<workspace>/eco-intent/cyclochila-australasiae/dist/cyclochila-australasiae.10d",
-    "sha256": "df640d9ddd6be3c381f2eb3730c48065fc40d13e49d730a0f9cc6adb68fd503f"
+    "bytes": 149504,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\cyclochila-australasiae\\subd\\export\\cyclochila-australasiae-pbr.10d",
+    "sha256": "75f01101877217eaebd6d3b4b0948ef8462fba2d8b67919568a3c7f033387427"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 210876,
+      "bytes": 4847610,
       "camera_distance_applied": 0.16387583315372467,
       "camera_distance_requested": 0.16387583315372467,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "e2d5824698fa4b39d4320d9c721c892626ff05cfbdaeecc4cd6076edd8de364a",
+      "sha256": "57e2f7fba87a5e99eeb8d33ad3f5dbb236cbfa79c6cc4489429b1d01f0c4b25f",
       "width": 2048
     },
     {
-      "bytes": 178998,
+      "bytes": 4827627,
       "camera_distance_applied": 0.16387583315372467,
       "camera_distance_requested": 0.16387583315372467,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "dc3eca5cba3ccf2f3ea572683cff5a9d0d2ddcba33d9e7f0aedf3c581a8f5089",
+      "sha256": "436311edd8959a2f683733bf68b3495af0989120a6a499cb2932afca7c53d0cc",
       "width": 2048
     },
     {
-      "bytes": 178634,
+      "bytes": 4776589,
       "camera_distance_applied": 0.16387583315372467,
       "camera_distance_requested": 0.16387583315372467,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "db119a6677e4ff372a6044c86b34403c818787df3825de8851ef6e1cb0d7b627",
+      "sha256": "28cd355406d2fa8b494b70d6bbfde4bb26404bafb84821cca54cc8582372a349",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-16",
-  "slug": "cyclochila-australasiae",
-  "inspected_by_generator": false
+  ]
 }
