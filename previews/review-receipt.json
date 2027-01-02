@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.3584508895874023,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1543936,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_cyclochila-australasiae__ld2j523\\cyclochila-australasiae-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\cyclochila-australasiae\\dist\\cyclochila-australasiae-pbr.10d",
     "sha256": "6d189445f402606061f8ef7305ef10e47ef1deb8748d26fa4329ca2392de21fa"
   },
   "textures": {
     "asset_key": "outputs/cyclochila-australasiae-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_cyclochila-australasiae__ld2j523\\stage\\cyclochila-australasiae.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\cyclochila-australasiae\\dist\\cyclochila-australasiae.hmc",
     "hmc_sha256": "503b70c63de476a4cbc4ffb68f02585253b3c84142154393625652aef1504d1a",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4929903,
+      "bytes": 718131,
       "camera_distance_applied": 3.3584508895874023,
       "camera_distance_requested": 3.3584508895874023,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "89e1f3936e21b9612e8323dbe30006ef80f1174f3e5f982746ea6eea69db9a8f",
-      "width": 2048
+      "height": 768,
+      "sha256": "1cb6c46e1b2fa564a7e5115a30f1dae03c97ea33214be8439585339992d0b4d9",
+      "width": 768
     },
     {
-      "bytes": 4909230,
+      "bytes": 710759,
       "camera_distance_applied": 3.3584508895874023,
       "camera_distance_requested": 3.3584508895874023,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "5e7ae26c08985ff878b240414437093b408bff6019dd914c5041bcf00f134366",
-      "width": 2048
+      "height": 768,
+      "sha256": "8cbe3aadc43fbe0a7bf34f243eb6f0423c58e16c297857ca430b02b3791f97e6",
+      "width": 768
     },
     {
-      "bytes": 4813358,
+      "bytes": 693064,
       "camera_distance_applied": 3.3584508895874023,
       "camera_distance_requested": 3.3584508895874023,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "0baddbcb70f050158da8425dddb920dce929467308013b9acf123a1d4f9979d6",
-      "width": 2048
+      "height": 768,
+      "sha256": "2591e39a624b691c18c3c0491fc436e59229c2dffba601b5ac25bf42e4565333",
+      "width": 768
     }
   ]
 }
