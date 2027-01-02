@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1543936,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cyclochila-australasiae\\dist\\cyclochila-australasiae-pbr.10d",
+    "path": "cyclochila-australasiae/dist/cyclochila-australasiae-pbr.10d",
     "sha256": "6d189445f402606061f8ef7305ef10e47ef1deb8748d26fa4329ca2392de21fa"
   },
   "textures": {
     "asset_key": "outputs/cyclochila-australasiae-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\cyclochila-australasiae\\dist\\cyclochila-australasiae.hmc",
+    "hmc_path": "cyclochila-australasiae/dist/cyclochila-australasiae.hmc",
     "hmc_sha256": "503b70c63de476a4cbc4ffb68f02585253b3c84142154393625652aef1504d1a",
     "requested": 2,
     "resident": 2
